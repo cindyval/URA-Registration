@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>URA TIN Registration</title>
+
+    <link rel="stylesheet" href="portal.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+
+        <img src="pictures/ura-logo.png" alt="URA Logo">
+
+        <h1>TIN Registration Portal</h1>
+
+    </header>
+
+    <!-- Information bar -->
+    <div class="info-bar">
+        <p>Have your National ID ready before starting.</p>
+    </div>
+
+    <main>
+
+        <h2>Choose Taxpayer Type</h2>
+
+        <!-- Taxpayer type buttons -->
+        <div class="taxpayer-options">
+
+            <input type="radio" id="individual"
+                   name="taxpayer" value="individual" checked>
+
+            <label for="individual">Individual Taxpayer</label>
+
+            <input type="radio" id="business"
+                   name="taxpayer" value="business">
+
+            <label for="business">Business Entity</label>
+
+        </div>
+
+        <!-- Registration form -->
+        <form action="#" method="post">
+
+            <fieldset>
+
+                <legend>Section A: Individual Taxpayer Details</legend>
+
+                <!-- Full Name -->
+                <div class="form-group">
+
+                    <label for="fullname">Full Name:</label>
+
+                    <input type="text" id="fullname"
+                           name="fullname" required>
+
+                </div>
+
+                <!-- NIN -->
+                <div class="form-group">
+
+                    <label for="nin">National Identification Number (NIN):</label>
+
+                    <input type="text" id="nin"
+                           name="nin"
+                           pattern="[A-Z]{2}[A-Z0-9]{12}"
+                           maxlength="14"
+                           minlength="14"
+                           title="Enter two capital letters followed by twelve letters or digits"
+                           required>
+
+                </div>
+
+                <!-- Date of Birth -->
+                <div class="form-group">
+
+                    <label for="dob">Date of Birth:</label>
+
+                    <input type="date" id="dob" name="dob">
+
+                </div>
+
+                <!-- Gender -->
+                <div class="form-group">
+
+                    <label>Gender:</label>
+
+                    <input type="radio" id="male"
+                           name="gender" value="Male">
+
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female"
+                           name="gender" value="Female">
+
+                    <label for="female">Female</label>
+
+                </div>
+
+                <!-- District -->
+                <div class="form-group">
+
+                    <label for="district">District:</label>
+
+                    <select id="district" name="district">
+
+                        <option value="">Select District</option>
+                        <option value="Kampala">Kampala</option>
+                        <option value="Wakiso">Wakiso</option>
+                        <option value="Mukono">Mukono</option>
+                        <option value="Jinja">Jinja</option>
+                        <option value="Mbarara">Mbarara</option>
+
+                    </select>
+
+                </div>
+
+                <!-- Phone -->
+                <div class="form-group">
+
+                    <label for="phone">Phone Number:</label>
+
+                    <input type="tel" id="phone"
+                           name="phone" required>
+
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email Address:</label>
+
+                    <input type="email" id="email" name="email">
+
+                </div>
+
+                <!-- File upload -->
+                <div class="form-group">
+
+                    <label for="nationalid">Upload National ID:</label>
+
+                    <input type="file" id="nationalid"
+                           name="nationalid"
+                           accept=".jpg,.pdf">
+
+                </div>
+
+                <button type="submit">Next</button>
+
+            </fieldset>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Uganda Revenue Authority</p>
+    </footer>
+
+</body>
+</html>

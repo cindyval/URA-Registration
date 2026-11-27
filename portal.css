@@ -1,0 +1,150 @@
+
+/* General styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Header */
+
+.header {
+    background-color: #003366;
+    color: white;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header img {
+    height: 100px;
+    width: auto;
+}
+
+/* Information bar */
+
+.info-bar {
+    background-color: #FFB81C;
+    color: #003366;
+    font-weight: bold;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Main content */
+
+main {
+    width: 80%;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+main h2 {
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+/* Taxpayer toggle buttons */
+
+.taxpayer-options {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.taxpayer-options input {
+    display: none;
+}
+
+.taxpayer-options label {
+    background-color: #eeeeee;
+    padding: 15px 25px;
+    cursor: pointer;
+    border: 1px solid #003366;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.taxpayer-options input:checked + label {
+    background-color: #003366;
+    color: white;
+}
+
+/* Form fieldset */
+
+fieldset {
+    border: 2px solid #003366;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+legend {
+    color: #003366;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Form groups */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+/* Gender radio buttons */
+
+.form-group input[type="radio"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.form-group input[type="radio"] + label {
+    display: inline;
+    margin-right: 15px;
+}
+
+/* Next button */
+
+button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #002244;
+}
+
+/* Footer */
+
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
